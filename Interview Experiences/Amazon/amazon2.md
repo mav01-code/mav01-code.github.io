@@ -19,6 +19,7 @@ Duration - 6 months
 2. 19/10/2026 (01:48 PM)- Got a mail saying I'm shortlisted for interview and will be receiving schedule soon
 3. 19/10/2026 (06:47 PM) - Interview schedule for round 1
 4. 21/10/2026 (10:00 - 11:00 AM) - Round -1 interview
+5. 28/12/2026 - Rejected
 
 ## Experience
 
@@ -59,7 +60,6 @@ def func(signals, k):
           break
     res = max(res, len(q))
 ```
-
 
 #### Time Complexity -> O(n^2)
 
